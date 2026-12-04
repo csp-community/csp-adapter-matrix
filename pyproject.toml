@@ -35,17 +35,13 @@ classifiers = [
 ]
 
 dependencies = [
-    "chatom>0.2.2",
+    "chatom>0.2.11",
     "csp",
-    "matrix-nio>=0.25",
+    "matrix-sdk-python>=0.18",
 ]
 
 [project.optional-dependencies]
-e2ee = [
-    "matrix-sdk-python>=0.18",
-]
 develop = [
-    "matrix-sdk-python>=0.18",
     "build",
     "bump-my-version",
     "check-dist",

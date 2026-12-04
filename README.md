@@ -9,7 +9,7 @@ A [csp](https://github.com/point72/csp) adapter for [Matrix](https://matrix.org)
 
 ## Overview
 
-The Matrix adapter reads and writes Matrix messages in [csp](https://github.com/point72/csp) graphs. It wraps the Matrix backend from [chatom](https://github.com/1kbgz/chatom), which uses [`matrix-nio`](https://pypi.org/project/matrix-nio/), or [`matrix-sdk-python`](https://pypi.org/project/matrix-sdk-python/) for end-to-end encrypted rooms.
+The Matrix adapter reads and writes Matrix messages in [csp](https://github.com/point72/csp) graphs. It wraps the Matrix backend from [chatom](https://github.com/1kbgz/chatom), which uses [`matrix-sdk-python`](https://pypi.org/project/matrix-sdk-python/).
 
 ## Chat Framework
 
@@ -23,11 +23,7 @@ Install with `pip`:
 pip install csp csp-adapter-matrix
 ```
 
-For end-to-end encrypted rooms, install the `e2ee` extra and create the adapter with `encrypted=True`:
-
-```bash
-pip install 'csp-adapter-matrix[e2ee]'
-```
+The adapter works in encrypted and unencrypted rooms. Set `store_path` in its `MatrixConfig` to a directory on local disk, where the device's encryption keys and login session are kept.
 
 ## License
 
