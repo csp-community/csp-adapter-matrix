@@ -26,5 +26,6 @@ if __name__ == "__main__":
         user_id=os.environ["MATRIX_USER_ID"],
         access_token=os.environ["MATRIX_ACCESS_TOKEN"],
         device_id=os.environ["MATRIX_DEVICE_ID"],
+        store_path=os.environ["MATRIX_STORE_PATH"],
     )
     csp.run(graph, MatrixAdapter(config), realtime=True)
