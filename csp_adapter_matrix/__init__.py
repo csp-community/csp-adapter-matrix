@@ -1,6 +1,6 @@
 """CSP adapter for Matrix, built on chatom."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from chatom.matrix import (
     MATRIX_CAPABILITIES,
