@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-You need Python >=3.10 on your machine to install `csp-adapter-matrix`.
+You need Python >=3.11 on your machine to install `csp-adapter-matrix`.
 
 ## Install with `pip`
 
